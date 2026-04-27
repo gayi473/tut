@@ -1,0 +1,207 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web Development Tutorial</title>
+
+<style>
+body{
+font-family:Times New Roman,sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#333;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+nav{
+background:#555;
+padding:12px;
+text-align:center;
+}
+
+nav button{
+background:none;
+border:none;
+color:white;
+margin:10px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+nav button:hover{
+color:yellow;
+}
+
+.container{
+padding:20px;
+}
+
+.section{
+display:none;
+background:pink;
+padding:20px;
+border-radius:10px;
+}
+
+.active{
+display:block;
+}
+
+h2{
+color:#333;
+}
+
+ul{
+line-height:1.8;
+}
+
+button.check{
+padding:10px;
+background:teal;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button.check:hover{
+background:darkcyan;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Web Development Tutorial</h1>
+<p>Learn HTML, CSS & JavaScript</p>
+</header>
+
+<nav>
+<button onclick="showSection('html')">HTML</button>
+<button onclick="showSection('css')">CSS</button>
+<button onclick="showSection('js')">JavaScript</button>
+</nav>
+
+<div class="container">
+
+<!-- HTML Page -->
+<div class="section active" id="html">
+<h2>HTML Topics</h2>
+
+<ul>
+<li>Headings (h1 to h6)</li>
+<li>Paragraphs (p)</li>
+<li>Links and Images</li>
+<li>Lists (ul, ol, li)</li>
+<li>Forms and Inputs</li>
+<li>Tables</li>
+<li>Div and Span</li>
+</ul>
+
+<h3>Sample HTML Code</h3>
+
+<pre>
+&lt;h1&gt;Welcome&lt;/h1&gt;
+&lt;p&gt;This is paragraph&lt;/p&gt;
+</pre>
+
+</div>
+
+<!-- CSS Page -->
+<div class="section" id="css">
+<h2>CSS Topics</h2>
+
+<ul>
+<li>Selectors</li>
+<li>Colors and Backgrounds</li>
+<li>Box Model</li>
+<li>Flexbox</li>
+<li>Grid</li>
+<li>Animations</li>
+<li>Responsive Design</li>
+</ul>
+
+<h3>Sample CSS Code</h3>
+
+<pre>
+body{
+background:lightblue;
+font-family:Arial;
+}
+</pre>
+
+</div>
+
+<!-- JavaScript Page -->
+<div class="section" id="js">
+<h2>JavaScript Topics</h2>
+
+<ul>
+<li>Variables (var, let, const)</li>
+<li>Functions</li>
+<li>Events</li>
+<li>DOM Manipulation</li>
+<li>Loops</li>
+<li>Conditions</li>
+<li>Arrays & Objects</li>
+</ul>
+
+<button class="check" onclick="showMessage()">
+Click Me For Checking
+</button>
+
+<p id="output"></p>
+
+<h3>Sample JavaScript Code</h3>
+
+<pre>
+function greet(){
+alert("Hello");
+}
+</pre>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Web Tutorial | Learn & Grow 🚀</p>
+</footer>
+
+<script>
+function showSection(sectionId){
+
+let sections=document.querySelectorAll(".section");
+
+sections.forEach(function(section){
+section.classList.remove("active");
+});
+
+document.getElementById(sectionId).classList.add("active");
+
+}
+
+function showMessage(){
+document.getElementById("output").innerText=
+"JavaScript is working!";
+}
+</script>
+
+</body>
+</html>
